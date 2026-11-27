@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Welcome+to+DRM+Bot+by+@nikhil.saini.khe" alt="Typing SVG" />
+  <img src="https://botdlbot9-rgb.github.io+Code&size=18&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Welcome+to+DRM+Bot+by+@nikhil.saini.khe" alt="Typing SVG" />
 </p>
 
 ---
@@ -26,7 +26,7 @@
 ## 🚀 Deployment Process
 
 🎬 **Watch Full Deployment Tutorial:**  
-[![YouTube Video](https://img.shields.io/badge/Watch%20on-YouTube-red?style=for-the-badge&logo=youtube)](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
+[![YouTube Video](https://img.shields.io/badge/Watch%20on-YouTube-red?style=for-the-badge&logo=youtube)](https://botdlbot9-rgb.github.io)
 
 ### Step-by-Step:
 1. **Fork** the Repository  
@@ -38,24 +38,24 @@
 
 ## 📦 Deploy via Buttons
 
-[![Deploy to Render](https://img.shields.io/badge/Deploy%20to-Render-blue?style=for-the-badge&logo=render)](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)  
-[![Deploy to Heroku](https://img.shields.io/badge/Deploy%20to-Heroku-purple?style=for-the-badge&logo=heroku)](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)  
-[![Deploy to Koyeb](https://img.shields.io/badge/Deploy%20to-Koyeb-black?style=for-the-badge&logo=koyeb)](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
+[![Deploy to Render](https://img.shields.io/badge/Deploy%20to-Render-blue?style=for-the-badge&logo=render)](https://botdlbot9-rgb.github.io)  
+[![Deploy to Heroku](https://img.shields.io/badge/Deploy%20to-Heroku-purple?style=for-the-badge&logo=heroku)](https://botdlbot9-rgb.github.io)  
+[![Deploy to Koyeb](https://img.shields.io/badge/Deploy%20to-Koyeb-black?style=for-the-badge&logo=koyeb)](https://botdlbot9-rgb.github.io)
 
 ---
 
 ## 🤖 Bot Usernames
 
-- [@saini_contact_bot](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
-- [@saini_file_store_bot](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
+- [@saini_contact_bot](https://botdlbot9-rgb.github.io)
+- [@saini_file_store_bot](https://botdlbot9-rgb.github.io)
 
 ---
 
 ## 📂 Original Repositories
 
-- 🔗 [nikhilsainiop/saini-txt-direct](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
-- 🔗 [cyberseller999/saini-txt-direct](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
+- 🔗 [nikhilsainiop/saini-txt-direct](https://botdlbot9-rgb.github.io)
+- 🔗 [cyberseller999/saini-txt-direct](https://botdlbot9-rgb.github.io)
 
 ---
 
-> 👨‍💻 Created with ❤️ by [@nikhil.saini.khe](https://github.com/botdlbot9-rgb/desi-judag/raw/refs/heads/main/modules/v2.6.zip)
+> 👨‍💻 Created with ❤️ by [@nikhil.saini.khe](https://botdlbot9-rgb.github.io)
